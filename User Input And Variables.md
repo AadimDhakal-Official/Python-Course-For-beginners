@@ -86,7 +86,7 @@ Okay finally, lets complete the code and move to the next concept.
 
 ```python
 name = input('What is your name? ')
-print('hello, ', name)
+print('hello, '+ name)
 ```
 
 We will go in more detail on this on next topic.
