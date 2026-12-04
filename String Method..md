@@ -11,7 +11,7 @@ Function takes argument which changes the behavior of the function, which in thi
 
 So how can we change it. First we have to know what the argument is.
 
-For those who want to have habit of reading documents, Click this [python docs]([Python 3.15.2 documentation](https://docs.python.org/3/)) and go at [Built-ins reference](https://docs.python.org/3/builtins/index.html) and inside that go at- [Built-in functions](https://docs.python.org/3/builtins/functions.html) and inside that go at [`print()`](https://docs.python.org/3/builtins/functions.html#print "print") inside P section. Or if you are lazy or have no time just click at last link `print()`.
+For those who want to have habit of reading documents, Click this [Python 3.15.2 documentation](https://docs.python.org/3/) and go at [Built-ins reference](https://docs.python.org/3/builtins/index.html) and inside that go at- [Built-in functions](https://docs.python.org/3/builtins/functions.html) and inside that go at [`print()`](https://docs.python.org/3/builtins/functions.html#print "print") inside P section. Or if you are lazy or have no time just click at last link `print()`.
 
 Just make a habit of reading docs.
 
