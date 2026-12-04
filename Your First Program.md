@@ -33,7 +33,7 @@ And as you expected our program ==🟢hello.py== also has a function and which u
 There is also another term called arguments.
 
 ```
-Arguments is just an input to a function, that somehow influences its behavior.
+Arguments is just an input to a function, that somehow influences its behavior. It is a value you pass onto the function.
 ```
 
 I am sure you didn't have any error when running `hello.py` but let me tell you in advance that while you are learning or even in future, you are gonna have a lots of mistake like wandering for hours by missing a single parenthesis somewhere or if it was another language, the most popular error is forgetting a semicolon ':' yes this sign.
