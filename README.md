@@ -11,4 +11,5 @@
 [String Method](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/String%20Method..md) <br>
 [Escaping Characters Part 1](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Escaping%20Characters.md) <br>
 [Escaping Characters Part 2](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Escaping%20Characters%20Part%202.md) <br>
-[F String Interplotation](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/F%20String%20Interplotation.md)
+[F String Interplotation](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/F%20String%20Interplotation.md) <br>
+[Cleaning Users Inputs](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Cleaning%20user%20Input.md)
