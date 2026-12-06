@@ -9,4 +9,5 @@
 [User Input And Variables](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/User%20Input%20And%20Variables.md) <br>
 [F Strings](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/F%20Strings.md) <br>
 [String Method](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/String%20Method..md) <br>
-[Escaping Characters Part 1](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Escaping%20Characters.md)
+[Escaping Characters Part 1](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Escaping%20Characters.md) <br>
+[Escaping Characters Part 2](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Escaping%20Characters%20Part%202.md)
