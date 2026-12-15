@@ -6,7 +6,7 @@ Before moving forward, let me clearly explain what is arguments and parameters. 
 
 ## 1. Parameter
 
-A parameter is a variable that acts as a placeholder to receive a value.
+A parameter is a variable that acts as a placeholder to receive a value when the function is called. And what is function. It comes later.
 
 Example:
 
