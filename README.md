@@ -14,4 +14,5 @@
 [F String Interplotation](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/F%20String%20Interplotation.md) <br>
 [Cleaning Users Inputs](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Cleaning%20user%20Input.md) <br>
 [Refining code Structure](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Refining%20Code%20Structure.md) <br>
-[String Splitting](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/String%20Splitting.md)
+[String Splitting](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/String%20Splitting.md) <br>
+[Integers And Arithemetic](https://github.com/AadimDhakal-Official/Python-Course-For-beginners/blob/main/Integers%20And%20Arithemetic.md)
