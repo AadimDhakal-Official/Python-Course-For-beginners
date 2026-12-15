@@ -1,4 +1,4 @@
-So the parameters like `end = '\n'` they are called positional parameters. The reason is very simple cause they print whatever comes first. Meaning whichever parameter is first, it gets printed.
+So the parameters like `name = 'Aadim'` they are called positional parameters. The reason is very simple cause they print whatever comes first. Meaning whichever parameter is first, it gets printed.
 
 Before moving forward, let me clearly explain what is arguments and parameters. This will be a very long note. But try to understand.
 
